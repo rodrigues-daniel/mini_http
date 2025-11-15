@@ -1,0 +1,29 @@
+# Compiled output
+/target/
+
+# Rust/Cargo specific files
+**/*.rs.bk
+Cargo.lock
+
+# Logs
+*.log
+
+# Backup and temporary files
+*~
+*.swp
+*.swo
+
+# IDE / Editor files
+.idea/
+.vscode/
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Output binaries
+*.exe
+*.dll
+*.dylib
+*.so
